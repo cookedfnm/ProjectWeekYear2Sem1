@@ -148,6 +148,7 @@ int main(void)
   {
       Display_Poll();
 
+      //*****************************************ADC*****************************************
       if (adc_ready == 1u)
       {
           HAL_ADC_Stop_DMA(&hadc1);
@@ -162,6 +163,7 @@ int main(void)
           }
           ADC_StartSampling();
       }
+      //**************************************************************************************
 
       float comparator_frequency, comparator_speed;
       if (Comparator_ReadResult(&comparator_frequency, &comparator_speed))

@@ -41,7 +41,7 @@ void ADC_StartSampling(void)
     //the ADC is ready, but it waits for triggers from TIM6
 
     //start the timer
-    if (HAL_TIM_Base_Start(&htim6) != HAL_OK) //0-199 then capture at 200us
+    if (HAL_TIM_Base_Start(&htim6) != HAL_OK) //0-199 then capture
     {
         Error_Handler();
     }
@@ -51,6 +51,26 @@ void ADC_StartSampling(void)
 void ADC_SendData(void)
 {
     char msg[50];
+
+    //***************************************uncomment to display voltage***************************************
+//    for (int i = 0; i < ADC_N; i++)
+//    {
+//        // Convert ADC reading to millivolts.
+//        // This assumes the ADC reference voltage is 3.3 V.
+//        uint32_t millivolts =
+//            ((uint32_t)adc_buffer[i] * 3300u) / 4095u;
+//
+//        // Format as volts, for example: 1.650 V
+//        snprintf(msg, sizeof(msg), "%lu.%03lu V\r\n",
+//                 (unsigned long)(millivolts / 1000u),
+//                 (unsigned long)(millivolts % 1000u));
+//
+//        HAL_UART_Transmit(&huart2,
+//                          (uint8_t *)msg,
+//                          strlen(msg),
+//                          100);
+//    }
+    //***********************************************************************************************************
 
     for (int i = 0; i < ADC_N; i++)
     {
@@ -67,7 +87,7 @@ void ADC_SendData(void)
 // DMA completion callback
 void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc) //points to an ADC handle: a structure containing information about an ADC, including its configuration and state
 {
-    if (hadc->Instance == ADC1) //calls it when the ADC conversion transfer completes
+    if (hadc->Instance == ADC1) //calls it when the ADC conversion transfer completes; ensure triggered by ADC1
     {
         HAL_TIM_Base_Stop(&htim6); //stops the timer
         adc_ready = 1;

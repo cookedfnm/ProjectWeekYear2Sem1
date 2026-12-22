@@ -20,6 +20,8 @@ EEEE2072 is a Doppler radar speed sensor on a Nucleo-L476RG board. It measures s
 
 **Final firmware.** In STM32CubeIDE, choose File, Open Projects from File System, and select `EEEE2072/Week_2/Final_week_2_3`. Build it and run it on the board.
 
+The `Core` source in this project matches https://github.com/eazen32-glitch/EEE2072_semester1 (commit 66d6fc5, 22 Dec 2026).
+
 **Proteus simulation.** Open `F401_Tasks_2457.pdsprj` and set the U1 program file to `F401_Tasks_2457_group.hex`. To rebuild the HEX file, run `export_demo.sh` (Linux) or `build_hex.bat` (Windows) in `F401_source`. The Nucleo project is a wiring model only, because Proteus has no STM32L476 processor model.
 
 **Simulink model.** In MATLAB, run `build_task9a_model.m` to create the model, then `run_task9a.m`. It needs the Phased Array System, DSP System and Signal Processing Toolboxes.
