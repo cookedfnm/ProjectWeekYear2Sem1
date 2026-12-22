@@ -1,0 +1,7 @@
+* text=auto
+*.pdsprj binary
+*.png binary
+*.hex -text
+*.asc -text
+*.sh text eol=lf
+*.bat text eol=crlf

@@ -1,0 +1,52 @@
+Task 9a results, 17-Dec-2026 08:05:37
+link utilisation PC->STM32 = 88.8 %
+
+tone  256 Hz interp=0: true 13.13 km/h, read 253.90 Hz = 13.02 km/h, status 0
+tone  480 Hz interp=0: true 24.61 km/h, read 478.50 Hz = 24.53 km/h, status 0
+tone  512 Hz interp=0: true 26.25 km/h, read 512.70 Hz = 26.29 km/h, status 0
+tone 1000 Hz interp=0: true 51.27 km/h, read 1001.00 Hz = 51.32 km/h, status 0
+tone  256 Hz interp=1: true 13.13 km/h, read 256.10 Hz = 13.13 km/h, status 0
+tone  480 Hz interp=1: true 24.61 km/h, read 480.10 Hz = 24.61 km/h, status 0
+tone  512 Hz interp=1: true 26.25 km/h, read 511.90 Hz = 26.25 km/h, status 0
+tone 1000 Hz interp=1: true 51.27 km/h, read 999.90 Hz = 51.27 km/h, status 0
+overspeed  60 km/h (1170 Hz): read 60.08 km/h status 0
+overspeed 100 km/h (1950 Hz): read 99.89 km/h status 0
+overspeed 120 km/h (2341 Hz): read 119.92 km/h status 0
+overspeed 128 km/h (2497 Hz): read 127.93 km/h status 0
+overspeed 140 km/h (2731 Hz): read 116.41 km/h status 0
+overspeed 160 km/h (3121 Hz): read 96.38 km/h status 0
+overspeed 180 km/h (3511 Hz): read 76.36 km/h status 0
+overspeed 200 km/h (3901 Hz): read 56.33 km/h status 0
+overspeed 240 km/h (4681 Hz): read 16.27 km/h status 0
+range  20 m fw_mode=0: correct 100 %, wrong 0 %, no target 0 %
+range  40 m fw_mode=0: correct 100 %, wrong 0 %, no target 0 %
+range  60 m fw_mode=0: correct 100 %, wrong 0 %, no target 0 %
+range  80 m fw_mode=0: correct 100 %, wrong 0 %, no target 0 %
+range 100 m fw_mode=0: correct 100 %, wrong 0 %, no target 0 %
+range 150 m fw_mode=0: correct 100 %, wrong 0 %, no target 0 %
+range 200 m fw_mode=0: correct 50 %, wrong 50 %, no target 0 %
+range 300 m fw_mode=0: correct 0 %, wrong 100 %, no target 0 %
+range  20 m fw_mode=1: correct 100 %, wrong 0 %, no target 0 %
+range  40 m fw_mode=1: correct 100 %, wrong 0 %, no target 0 %
+range  60 m fw_mode=1: correct 100 %, wrong 0 %, no target 0 %
+range  80 m fw_mode=1: correct 100 %, wrong 0 %, no target 0 %
+range 100 m fw_mode=1: correct 0 %, wrong 0 %, no target 100 %
+range 150 m fw_mode=1: correct 0 %, wrong 0 %, no target 100 %
+range 200 m fw_mode=1: correct 0 %, wrong 0 %, no target 100 %
+range 300 m fw_mode=1: correct 0 %, wrong 0 %, no target 100 %
+BER 1e-05 crc=1: frames 200, correct 157, lost 43, wrong 0, bad packets 46
+BER 1e-04 crc=1: frames 200, correct 24, lost 176, wrong 0, bad packets 358
+BER 3e-04 crc=1: frames 200, correct 1, lost 199, wrong 0, bad packets 853
+BER 1e-03 crc=1: frames 200, correct 0, lost 200, wrong 0, bad packets 1487
+BER 1e-05 crc=0: frames 200, correct 200, lost 0, wrong 0, bad packets 0
+BER 1e-04 crc=0: frames 200, correct 192, lost 8, wrong 0, bad packets 4
+BER 3e-04 crc=0: frames 200, correct 177, lost 23, wrong 0, bad packets 16
+BER 1e-03 crc=0: frames 200, correct 147, lost 53, wrong 0, bad packets 39
+BER 1e-05 crc=2: frames 200, correct 200, lost 0, wrong 0, bad packets 46
+BER 1e-04 crc=2: frames 200, correct 145, lost 55, wrong 0, bad packets 358
+BER 3e-04 crc=2: frames 200, correct 20, lost 180, wrong 0, bad packets 853
+BER 1e-03 crc=2: frames 200, correct 0, lost 200, wrong 0, bad packets 1487
+threshold 2.5 mV: false alarms 0 % (10 frames); correct at [80 100 125 150 200] m: [100 100 100 100 10] %
+threshold 5.0 mV: false alarms 0 % (10 frames); correct at [80 100 125 150 200] m: [100 100 30 0 0] %
+threshold 7.5 mV: false alarms 0 % (10 frames); correct at [80 100 125 150 200] m: [100 70 0 0 0] %
+threshold 10.0 mV: false alarms 0 % (10 frames); correct at [80 100 125 150 200] m: [100 0 0 0 0] %
